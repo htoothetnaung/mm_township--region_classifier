@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.streamlit/
+
+# Sensitive/local data
+nrc_codes_unicode.json
+
+# Generated models and outputs
+*.pkl
+presentation_charts/
+scrdr_tree_visuals/
+tree_structure.txt
+
+# Local logs and debug artifacts
+debug_output.txt
+debug_error.txt
+verification_results.txt
